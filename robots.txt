@@ -1,0 +1,12 @@
+# robots.txt for Code Route DZ
+# https://coderoute.pages.dev/
+
+# Allow all search engines to crawl everything
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://coderoute.pages.dev/sitemap.xml
+
+# Crawl-delay (optional - be nice to servers)
+# Crawl-delay: 10
